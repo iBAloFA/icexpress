@@ -17,12 +17,10 @@ import { useHashScroll } from '../lib/hooks'
 import { useSite } from '../lib/store'
 
 const TOPICS = [
-  'Parts quote',
-  'Vehicle purchase',
-  'Workshop booking',
   'Ice order',
   'Machine rental',
-  'Trade & fleet',
+  'Standing order',
+  'Event & bulk ice',
   'Something else',
 ]
 
@@ -58,13 +56,13 @@ export default function Contact() {
     <>
       <PageHero
         eyebrow="Contact"
-        title="Tell us the car,"
-        accent="part or drop."
-        body="A part number, a workshop booking, an ice drop or a fleet conversation — it all reaches the same Lekki desk."
+        title="Tell us the zone,"
+        accent="bags or machine."
+        body="An ice order, a standing order, a machine rental or a full event — it all reaches the same Lekki cold room desk."
         meta={
           <>
             <span>Replies within 1 working day</span>
-            <span>Counter &amp; workshop · Mon–Sat</span>
+            <span>Orders desk · Mon–Sat</span>
             <span>Cold room · 24/7</span>
           </>
         }
@@ -190,7 +188,7 @@ export default function Contact() {
                 <li>
                   <MapPin size={18} />
                   <div>
-                    <span>Parts counter &amp; cold room</span>
+                    <span>Cold room &amp; orders desk</span>
                     <p>{content.contact.address}</p>
                   </div>
                 </li>
@@ -210,7 +208,7 @@ export default function Contact() {
                   <div>
                     <span>Instagram</span>
                     <a href={content.contact.instagram} target="_blank" rel="noreferrer">
-                      Follow the workshop and cold room
+                      Follow the cold room
                     </a>
                   </div>
                 </li>
@@ -223,14 +221,14 @@ export default function Contact() {
               </p>
             )}
             <div className="contact-card__links">
-              <Link to="/parts" className="text-link">
-                Browse parts <ArrowRight size={14} />
-              </Link>
-              <Link to="/services" className="text-link text-link--ice">
-                Vehicle services <ArrowRight size={14} />
-              </Link>
               <Link to="/cold-room" className="text-link text-link--ice">
-                Cold room &amp; rentals <ArrowRight size={14} />
+                Cold room &amp; ice <ArrowRight size={14} />
+              </Link>
+              <Link to="/cold-room#rentals" className="text-link">
+                Machine rental <ArrowRight size={14} />
+              </Link>
+              <Link to="/delivery" className="text-link">
+                Delivery zones <ArrowRight size={14} />
               </Link>
             </div>
           </aside>
@@ -240,7 +238,7 @@ export default function Contact() {
       <section className="section section--paper" id="about">
         <div className="container about-grid">
           <div className="about-grid__media">
-            <img src={`${import.meta.env.BASE_URL}images/hero-auto.webp`} alt="The ICE XPRESS parts counter and workshop" loading="lazy" />
+            <img src={`${import.meta.env.BASE_URL}images/cold-machine.webp`} alt="A commercial ice machine in the ICE XPRESS cold room" loading="lazy" />
           </div>
           <div>
             <p className="eyebrow">

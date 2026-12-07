@@ -1,10 +1,10 @@
 import { Link } from 'react-router-dom'
 import { Accordion, PageHero, Reveal } from '../components/ui'
-import { ArrowRight, Box, Check, Globe, ShieldCheck, Snowflake, Truck } from '../components/Icons'
+import { ArrowRight, Box, Check, Globe, Snowflake, Truck } from '../components/Icons'
 import { useHashScroll } from '../lib/hooks'
 import { useSite } from '../lib/store'
 
-const STEP_ICONS = [Box, ShieldCheck, Truck, Check]
+const STEP_ICONS = [Snowflake, Globe, Truck, Check]
 
 export default function Delivery() {
   const { content } = useSite()
@@ -14,16 +14,16 @@ export default function Delivery() {
   return (
     <>
       <PageHero
-        eyebrow="Delivery & fitting"
-        title="Lagos same-day,"
-        accent="nationwide in days."
-        body="Parts move by zone, workshop jobs run on booked bays, and ice follows its own cold-room route. Here is exactly how an ICE XPRESS order is confirmed, handed over and warranted."
+        eyebrow="Ice delivery"
+        title="Same-day on the island,"
+        accent="scheduled beyond."
+        body="Ice is weighed, bagged and sealed in the Lekki cold room, then dropped by zone. Machines are delivered, installed and checked by the same team. Here is how an ICE XPRESS order is confirmed and handed over."
         meta={
           <>
-            <span>Lagos same-day</span>
-            <span>Nationwide 2–4 days</span>
-            <span>Workshop fitting</span>
-            <span>Tracked dispatch</span>
+            <span>Same-day island drops</span>
+            <span>Next-day mainland</span>
+            <span>Scheduled routes</span>
+            <span>Machine installation</span>
           </>
         }
       />
@@ -36,7 +36,7 @@ export default function Delivery() {
               The route
             </p>
             <h2 className="section-head__title">
-              Four steps, <em>one team.</em>
+              Four steps, <em>one cold room.</em>
             </h2>
           </div>
         </div>
@@ -98,22 +98,22 @@ export default function Delivery() {
               <Globe size={22} />
               <h3>What is in a quote</h3>
               <p>
-                You get one figure covering the part at the listed price, dispatch or delivery to your zone, and
-                workshop labour where a fitting job is booked. Nothing is added after you approve.
+                You get one figure covering the ice, the packing and delivery to your zone. Machine rental quotes cover
+                delivery, installation, sanitisation and the first service. Nothing is added after you approve.
               </p>
             </div>
             <ul>
               <li>
-                <Check size={15} /> Part checked against the plate or VIN
+                <Check size={15} /> Every bag weighed and sealed before dispatch
               </li>
               <li>
-                <Check size={15} /> Delivery window confirmed before dispatch
+                <Check size={15} /> Delivery window confirmed before the drop
               </li>
               <li>
-                <Check size={15} /> Workshop quote approved before work starts
+                <Check size={15} /> Machine site checked before installation
               </li>
               <li>
-                <Check size={15} /> Invoice and warranty note with every sale
+                <Check size={15} /> Delivery note with every order
               </li>
             </ul>
           </div>
@@ -137,8 +137,8 @@ export default function Delivery() {
           </div>
           <div className="pack-card pack-card--warn">
             <div className="pack-card__head">
-              <ShieldCheck size={22} />
-              <h2>Fitment &amp; returns</h2>
+              <Snowflake size={22} />
+              <h2>Rental terms &amp; returns</h2>
             </div>
             <ul className="check-list">
               {logistics.restrictions.map((item) => (
@@ -149,8 +149,8 @@ export default function Delivery() {
               ))}
             </ul>
             <p className="pack-card__foot">
-              Not sure whether a part is right? Send the plate or VIN before you pay — we would rather check twice than
-              fit once.
+              Need a standing order for a bar, kitchen or hotel? Tell us the daily volume and we will plan the drops
+              around your service.
             </p>
           </div>
         </div>
@@ -161,14 +161,14 @@ export default function Delivery() {
           <div>
             <p className="eyebrow">
               <span className="eyebrow__dot" aria-hidden="true" />
-              Delivery &amp; workshop FAQ
+              Delivery &amp; rental FAQ
             </p>
             <h2 className="section-head__title">
               The full <em>answers.</em>
             </h2>
             <p className="section-head__body">
-              Still unsure about a part, a zone or a slot? Message us — delivery and workshop questions are answered
-              within one working day.
+              Still unsure about a zone, a cut-off or a machine? Message us — cold room questions are answered within
+              one working day.
             </p>
             <Link to="/contact" className="btn btn--primary">
               Ask a delivery question <ArrowRight size={16} />
@@ -183,16 +183,19 @@ export default function Delivery() {
           <div className="cold-band__body">
             <p className="eyebrow eyebrow--ice">
               <span className="eyebrow__dot" aria-hidden="true" />
-              Ice follows its own route
+              Ready when you are
             </p>
-            <h2 className="cold-band__title">Ordered by bag, dropped the same day.</h2>
+            <h2 className="cold-band__title">Build the order in the cold room.</h2>
             <p className="cold-band__text">
-              Ice is scheduled separately from parts, with zone cut-offs shown on the Cold Room page. Machine rentals
-              are delivered and installed by the same team.
+              Pick bags or blocks, then send the list on WhatsApp. For a machine, tell us the site and the output you
+              need; we confirm the install window from the same desk.
             </p>
             <div className="cold-band__ctas">
-              <Link to="/cold-room" className="btn btn--ice">
-                <Snowflake size={16} /> Cold room &amp; ice
+              <Link to="/cold-room#ice" className="btn btn--ice">
+                <Snowflake size={16} /> Ice &amp; cold room
+              </Link>
+              <Link to="/cold-room#rentals" className="btn btn--ice-ghost">
+                Machine rental <ArrowRight size={16} />
               </Link>
             </div>
           </div>

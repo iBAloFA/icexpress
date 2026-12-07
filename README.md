@@ -1,6 +1,8 @@
-# ICE XPRESS — auto parts, vehicle services, cold room & admin
+# ICE XPRESS — cold room, ice supply & machine rental
 
-A production storefront for **ICE XPRESS**: genuine auto parts and workshop services in Lekki, Lagos, delivered across Lagos and nationwide — plus shipped foreign-used vehicles (accident-free and accidented) sold with disclosed condition, alongside a 24/7 cold room selling ice and renting ice machines. The whole site — copy, parts, vehicles, service menu, prices, ice lines, rentals, delivery zones and FAQs — is editable from a built-in admin panel that publishes straight to this repository. There is no server to run.
+A production storefront for **ICE XPRESS Cold Chain**: a 24-hour Lekki cold room selling clear, block and crushed ice by the bag, delivered across Lagos, plus commercial ice machines for rent — delivered, installed and serviced. The whole site — copy, ice lines, prices, machine rates, delivery zones and FAQs — is editable from a built-in admin panel that publishes straight to this repository. There is no server to run.
+
+This repository is the standalone ice and cold-room site. The auto parts, workshop and shipped-vehicle business was split into its own project (`XPRESS-AUTO` folder, saved separately). Parts, services, vehicles and categories remain in the content schema as empty arrays so the admin JSON stays valid, but they have no storefront UI here.
 
 ## Stack
 
@@ -24,13 +26,11 @@ npm run preview  # serve the production build
 
 - `brand`, `announcement`, `contact`, `currencies`
 - `hero`, `stats`, `features`
-- `categories[]`, `products[]` (parts; prices stored in **Naira**)
-- `services[]` (workshop menu: guide price, duration, includes)
-- `vehicles[]` (shipped foreign-used cars: accident-free or accidented, mileage, engine, transmission, price, disclosure)
-- `coldRoom` (copy, ice lines, delivery zones), `rentals[]`
-- `markets[]`, `logistics` (steps, FAQs, delivery/fitting notes), `about`
+- `coldRoom` (copy, ice lines, delivery zones, notes), `rentals[]`
+- `markets[]`, `logistics` (steps, FAQs, handover and rental notes), `about`
+- `categories[]`, `products[]`, `services[]`, `vehicles[]` — retained for schema compatibility, empty on this site
 
-Naira is the base currency, so every catalogue amount, service guide price and admin price field is entered in ₦. Display in GBP, USD and CAD is converted with the admin-editable `currencies.rates`, where each rate is the number of Naira one unit of that currency is worth (e.g. `GBP: 1764.41`). Visitors see Naira by default and can switch currency in the header.
+Naira is the base currency, so every ice price, machine rate and admin price field is entered in ₦. Display in GBP, USD and CAD is converted with the admin-editable `currencies.rates`, where each rate is the number of Naira one unit of that currency is worth (e.g. `GBP: 1764.41`). Visitors see Naira by default and can switch currency in the header.
 
 ## Admin panel
 
@@ -45,11 +45,9 @@ Token requirements:
 What the admin can do:
 
 - Edit brand, announcement, contact details, currency rates, hero, stats, features and about copy
-- Add, edit, duplicate, reorder-by-search and delete parts; upload product images
-- Manage the workshop service menu (guide price, duration, what is included, availability)
-- Manage shipped vehicles (condition: accident-free or accidented, mileage, engine, transmission, price, photos, availability)
-- Manage cold-room copy, ice lines, delivery zones and machine rentals
-- Edit logistics steps, delivery markets, FAQs, handover and fitment rules
+- Manage cold-room copy, ice lines, prices and delivery zones
+- Manage machine specs, daily/weekly/monthly rates, deposits and inclusions
+- Edit logistics steps, delivery markets, FAQs, handover and rental terms
 - Paste raw JSON in **Advanced JSON** and validate before applying
 
 Publishing:
@@ -85,15 +83,13 @@ One-time setup after the repository exists:
 
 | Route | Page |
 | --- | --- |
-| `/` | Home |
-| `/parts`, `/parts/:id` | Parts catalogue, part detail |
-| `/vehicles`, `/vehicles/:id` | Shipped foreign-used vehicles (accident-free & accidented), vehicle detail |
-| `/services` | Workshop service menu |
-| `/cold-room` | Ice & cold room, machine rentals |
-| `/delivery` | Delivery, fitting and zones |
-| `/contact` | Contact |
+| `/` | Ice & cold room landing |
+| `/cold-room` | Full ice list, order builder, delivery zones, machine rentals |
+| `/delivery` | Ice delivery routes, handover and rental terms |
+| `/contact` | Contact and standing-order enquiries |
+| `/admin` | Content admin (unlisted) |
 
-Aliases kept for old links: `/pantry` → `/parts`, `/shipping` → `/delivery`, `/rentals` → `/cold-room#rentals`, `/ice`, `/faq`, `/about`.
+Old links from the combined site redirect: `/parts`, `/vehicles`, `/services`, `/pantry` → `/`; `/rentals` → `/cold-room#rentals`; `/ice` → `/cold-room`; `/shipping` → `/delivery`; `/faq`, `/about` keep their anchors.
 
 ## Repository map
 
@@ -101,8 +97,8 @@ Aliases kept for old links: `/pantry` → `/parts`, `/shipping` → `/delivery`,
 public/data/content.json      live content (edited by the admin)
 public/images/                site imagery (WebP) + uploads/
 public/favicon.svg
-src/components/               layout, UI primitives, icons, product card
-src/pages/                    Home, Parts, ProductPage, Vehicles, VehiclePage, Services, ColdRoom, Delivery, Contact, Admin
+src/components/               layout, UI primitives, icons
+src/pages/                    Home, ColdRoom, Delivery, Contact, Admin
 src/admin/                    admin shell tabs, field components, context
 src/lib/                      content store, GitHub client, formatting, message builders
 src/styles/global.css         design system (storefront + admin)

@@ -9,17 +9,12 @@ import type { AdminContextValue, AdminTab } from '../admin/AdminContext'
 import AdvancedAdmin from '../admin/AdvancedAdmin'
 import ColdAdmin from '../admin/ColdAdmin'
 import LogisticsAdmin from '../admin/LogisticsAdmin'
-import PartsAdmin from '../admin/PartsAdmin'
 import RentalsAdmin from '../admin/RentalsAdmin'
-import ServicesAdmin from '../admin/ServicesAdmin'
 import SiteAdmin from '../admin/SiteAdmin'
-import VehiclesAdmin from '../admin/VehiclesAdmin'
 import { errorMessage } from '../admin/utils'
 import {
   AlertTriangle,
   ArrowRight,
-  Box,
-  Car,
   Check,
   ExternalLink,
   FileText,
@@ -31,7 +26,6 @@ import {
   Settings,
   ShieldCheck,
   Snowflake,
-  Sparkles,
   Upload,
 } from '../components/Icons'
 
@@ -75,9 +69,6 @@ function draftKey(repo: RepoConfig): string {
 const TABS: { id: AdminTab; label: string; short: string; icon: React.ReactNode }[] = [
   { id: 'overview', label: 'Overview', short: 'Overview', icon: <LayoutGrid size={17} /> },
   { id: 'site', label: 'Site & contact', short: 'Site', icon: <Settings size={17} /> },
-  { id: 'parts', label: 'Parts inventory', short: 'Parts', icon: <Box size={17} /> },
-  { id: 'vehicles', label: 'Shipped vehicles', short: 'Vehicles', icon: <Car size={17} /> },
-  { id: 'services', label: 'Workshop services', short: 'Services', icon: <Sparkles size={17} /> },
   { id: 'cold', label: 'Cold room', short: 'Cold room', icon: <Snowflake size={17} /> },
   { id: 'rentals', label: 'Machine rentals', short: 'Rentals', icon: <Globe size={17} /> },
   { id: 'logistics', label: 'Logistics & FAQ', short: 'Logistics', icon: <FileText size={17} /> },
@@ -87,9 +78,6 @@ const TABS: { id: AdminTab; label: string; short: string; icon: React.ReactNode 
 const BLURBS: Record<AdminTab, string> = {
   overview: 'Publish status, storefront health and repository details.',
   site: 'Brand, contact channels, currency rates and homepage copy.',
-  parts: 'Add, edit and retire parts. Changes go live when you publish.',
-  vehicles: 'Shipped stock, condition, landed prices and what is included.',
-  services: 'Workshop menu, guide prices, durations and inclusions.',
   cold: 'Ice products, delivery zones and the cold room intro.',
   rentals: 'Machine specs, rates, deposits and what is included.',
   logistics: 'Delivery steps, zones, handover, returns and FAQs.',
@@ -432,9 +420,6 @@ export default function Admin() {
               />
             )}
             {tab === 'site' && <SiteAdmin />}
-            {tab === 'parts' && <PartsAdmin />}
-            {tab === 'vehicles' && <VehiclesAdmin />}
-            {tab === 'services' && <ServicesAdmin />}
             {tab === 'cold' && <ColdAdmin />}
             {tab === 'rentals' && <RentalsAdmin />}
             {tab === 'logistics' && <LogisticsAdmin />}
@@ -478,12 +463,9 @@ function Overview({
   onReload: () => void
   goTab: (tab: AdminTab) => void
 }) {
-  const liveLines = draft.products.filter((product) => product.available).length
-  const featured = draft.products.filter((product) => product.featured).length
-  const liveServices = draft.services.filter((service) => service.available).length
-  const liveVehicles = draft.vehicles.filter((vehicle) => vehicle.available).length
   const iceLive = draft.coldRoom.products.filter((product) => product.available).length
   const machines = draft.rentals.filter((rental) => rental.available).length
+  const zones = draft.markets.length
 
   const warnings: { text: string; tab: AdminTab }[] = []
   if (!draft.contact.whatsapp) {
@@ -495,34 +477,20 @@ function Overview({
   if (!draft.contact.email) {
     warnings.push({ text: 'No email is set, so email quote buttons are hidden.', tab: 'site' })
   }
-  if (featured === 0) {
-    warnings.push({
-      text: 'No featured parts. The homepage falls back to the first four available parts.',
-      tab: 'parts',
-    })
+  if (iceLive === 0) {
+    warnings.push({ text: 'No ice lines are marked available, so there is nothing to order.', tab: 'cold' })
   }
-  if (featured > 4) {
-    warnings.push({ text: 'More than four parts are featured; the homepage shows the first four.', tab: 'parts' })
-  }
-  if (liveLines === 0) {
-    warnings.push({ text: 'Every part is sold out. The shop has nothing to quote.', tab: 'parts' })
-  }
-  if (liveServices === 0) {
-    warnings.push({ text: 'No workshop services are available, so the booking cards are empty.', tab: 'services' })
-  }
-  if (liveVehicles === 0) {
-    warnings.push({ text: 'No vehicles are marked available, so the shipped-stock pages are empty.', tab: 'vehicles' })
+  if (machines === 0) {
+    warnings.push({ text: 'No machines are marked available; rental enquiries still reach your WhatsApp.', tab: 'rentals' })
   }
   if (!draft.contact.address) {
     warnings.push({ text: 'No hub address is shown on the contact page.', tab: 'site' })
   }
 
   const stats = [
-    { label: 'Part lines', value: `${liveLines} / ${draft.products.length}`, note: 'live / total', tab: 'parts' as AdminTab, icon: <Box size={18} /> },
-    { label: 'Vehicles', value: `${liveVehicles} / ${draft.vehicles.length}`, note: 'in stock / total', tab: 'vehicles' as AdminTab, icon: <Car size={18} /> },
-    { label: 'Services', value: `${liveServices} / ${draft.services.length}`, note: 'bookable / total', tab: 'services' as AdminTab, icon: <Sparkles size={18} /> },
-    { label: 'Ice lines', value: String(iceLive), note: 'available now', tab: 'cold' as AdminTab, icon: <Snowflake size={18} /> },
-    { label: 'Rentals', value: String(machines), note: 'machines ready', tab: 'rentals' as AdminTab, icon: <Globe size={18} /> },
+    { label: 'Ice lines', value: `${iceLive} / ${draft.coldRoom.products.length}`, note: 'live / total', tab: 'cold' as AdminTab, icon: <Snowflake size={18} /> },
+    { label: 'Rentals', value: `${machines} / ${draft.rentals.length}`, note: 'ready / total', tab: 'rentals' as AdminTab, icon: <Globe size={18} /> },
+    { label: 'Delivery zones', value: String(zones), note: 'routes listed', tab: 'logistics' as AdminTab, icon: <Globe size={18} /> },
   ]
 
   return (
@@ -622,7 +590,7 @@ function Overview({
             {warnings.length === 0 ? (
               <div className="health-ok">
                 <Check size={18} />
-                <span>The storefront has the essentials: contact channel, featured lines and live stock.</span>
+                <span>The storefront has the essentials: contact channel, live ice lines and ready machines.</span>
               </div>
             ) : (
               <ul className="health-list">
@@ -638,15 +606,6 @@ function Overview({
               </ul>
             )}
             <div className="quick-links">
-              <button type="button" onClick={() => goTab('parts')}>
-                Parts <ArrowRight size={13} />
-              </button>
-              <button type="button" onClick={() => goTab('vehicles')}>
-                Vehicles <ArrowRight size={13} />
-              </button>
-              <button type="button" onClick={() => goTab('services')}>
-                Services <ArrowRight size={13} />
-              </button>
               <button type="button" onClick={() => goTab('cold')}>
                 Cold room <ArrowRight size={13} />
               </button>
@@ -822,8 +781,8 @@ function AdminLogin({
       <div className="admin-login__media">
         <div className="admin-login__media-inner">
           <Snowflake size={30} />
-          <p>“Parts, service and ice — one express stop.”</p>
-          <span>Parts counter · Workshop · Lagos cold room</span>
+          <p>“Clear ice and cold machines — one express stop.”</p>
+          <span>Cold room · Machine rental · Lekki</span>
         </div>
       </div>
     </div>

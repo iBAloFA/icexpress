@@ -2,17 +2,17 @@
   "version": 1,
   "brand": {
     "name": "ICE XPRESS",
-    "tagline": "Parts. Service. Ice. Delivered.",
-    "legalName": "ICE XPRESS Autoparts & Cold Chain",
-    "description": "Genuine auto parts, workshop vehicle services, and a 24-hour Lagos cold room for clear ice and ice-machine rental."
+    "tagline": "Clear ice. Cold room. Delivered.",
+    "legalName": "ICE XPRESS Cold Chain",
+    "description": "A 24-hour Lekki cold room for clear, block and crushed ice, plus commercial ice machines for rent, delivered and serviced."
   },
-  "announcement": "December slots: workshop bookings are open now, and the parts counter runs Mon–Sat, 8:00–19:00.",
+  "announcement": "Cold room running 24/7 — same-day ice across the island; machine rentals installed this week.",
   "contact": {
     "whatsapp": "13464068777",
     "phone": "+1 (346) 406-8777",
     "email": "kunleagbo3719@yahoo.com",
-    "address": "Parts counter, workshop & cold room, Lagos, Nigeria and Houston, Texas.",
-    "hours": "Counter & workshop Mon–Sat, 8:00–19:00 · Cold room 24/7",
+    "address": "Cold room, Lagos, Nigeria",
+    "hours": "Cold room 24/7 · Orders desk Mon–Sat, 8:00–19:00",
     "instagram": ""
   },
   "currencies": {
@@ -25,626 +25,57 @@
     }
   },
   "hero": {
-    "eyebrow": "Lagos · Parts · Workshop · Cold room",
-    "title": "Keep the car moving,",
-    "accent": "keep the drinks cold.",
-    "body": "Genuine parts for the cars Lagos actually drives, workshop servicing by appointment, and clear ice or a rented ice machine delivered same-day across the island — all from one Lekki hub.",
-    "image": "images/hero-auto.webp",
-    "imageCaption": "The parts counter and workshop floor — every part fitment-checked before it leaves the shelf."
+    "eyebrow": "Lekki · Clear ice · Machine rental",
+    "title": "Clear ice,",
+    "accent": "dropped on schedule.",
+    "body": "Clear cubes, block ice and crushed ice by the bag from our 24-hour Lekki cold room — delivered same-day across the island. Plus commercial ice machines for rent, delivered, installed and serviced.",
+    "image": "images/cold-ice.webp",
+    "imageCaption": "Clear ice, weighed, bagged and sealed in the Lekki cold room."
   },
   "stats": [
     {
-      "value": "1,200+",
-      "label": "Parts on the shelf"
+      "value": "24/7",
+      "label": "Cold room"
+    },
+    {
+      "value": "5",
+      "label": "Ice lines by the bag"
+    },
+    {
+      "value": "3",
+      "label": "Machines for rent"
     },
     {
       "value": "Same day",
-      "label": "Ice across Lagos Island"
-    },
-    {
-      "value": "6",
-      "label": "Workshop bays"
-    },
-    {
-      "value": "24/7",
-      "label": "Cold room"
+      "label": "Across Lagos Island"
     }
   ],
   "features": [
     {
-      "title": "Genuine or verified — never guesswork",
-      "body": "OEM parts and verified aftermarket brands we have used in the workshop ourselves. If the exact part is not in stock we tell you the delivery date instead of handing you a lookalike."
+      "title": "Filtered water, calibrated freeze",
+      "body": "Every batch is made on filtered water with a controlled freeze cycle, so cubes stay clear and melt slowly in the glass."
     },
     {
-      "title": "Fitment checked before dispatch",
-      "body": "Give us the plate, VIN or model and the counter confirms the part matches before it leaves the shelf. Wrong-part returns are rare because we check first."
+      "title": "Weighed and sealed before dispatch",
+      "body": "Bags are weighed, packed in food-grade liners and sealed before they leave the cold room. What you order is what arrives."
     },
     {
-      "title": "A workshop with a paper trail",
-      "body": "Every job gets a card: what was found, what was fitted, what it cost. You approve the quote on WhatsApp before any spanner moves."
+      "title": "Machines installed, not just dropped",
+      "body": "Rentals include delivery, installation, sanitisation and the first service. If a machine fails, we swap it while yours is serviced."
     },
     {
-      "title": "One hub, two trades",
-      "body": "The same Lekki yard runs the parts counter, the workshop and the cold room. Fleet accounts can settle parts, servicing and ice on one monthly invoice."
+      "title": "One cold room, one team",
+      "body": "Ice orders, deliveries and machine servicing run from the same Lekki desk. A standing order is one conversation, not three."
     }
   ],
-  "categories": [
-    {
-      "id": "engine",
-      "name": "Engine & filters",
-      "blurb": "Oil and air filters, plugs, belts and the service parts that keep an engine clean.",
-      "image": "images/cat-engine.webp"
-    },
-    {
-      "id": "brakes",
-      "name": "Brakes & suspension",
-      "blurb": "Pads, discs, shocks and bushings for stopping straight and riding level.",
-      "image": "images/cat-brakes.webp"
-    },
-    {
-      "id": "electrical",
-      "name": "Electrical & lighting",
-      "blurb": "Batteries, alternators, bulbs and the gremlins that stop a car starting.",
-      "image": "images/cat-electrical.webp"
-    },
-    {
-      "id": "oils",
-      "name": "Oils & fluids",
-      "blurb": "Engine oil, coolant, brake fluid and ATF — the right grade, not a guess.",
-      "image": "images/cat-oils.webp"
-    },
-    {
-      "id": "body",
-      "name": "Body & exterior",
-      "blurb": "Wipers, mirrors, trim and the small parts that finish a repair.",
-      "image": "images/cat-body.webp"
-    }
-  ],
-  "products": [
-    {
-      "id": "engine-oil-5w30",
-      "name": "Fully synthetic engine oil 5W-30",
-      "category": "oils",
-      "unit": "5 L bottle",
-      "weightKg": 4.8,
-      "price": 48500,
-      "blurb": "The everyday oil for most petrol engines. Correct grade, sealed bottle.",
-      "description": "Fully synthetic 5W-30 for modern petrol engines that see Lagos traffic. Stable at high temperature, easy on cold starts and safe for turbo and variable-valve engines. Five litres covers most four-cylinder oil changes with a little spare. Sealed with a tamper ring and batch number.",
-      "tags": [
-        "Fully synthetic",
-        "API SP",
-        "5 L"
-      ],
-      "badge": "Best seller",
-      "featured": true,
-      "available": true
-    },
-    {
-      "id": "oil-filter-toyota",
-      "name": "Oil filter — common Toyota & Lexus",
-      "category": "engine",
-      "unit": "1 filter",
-      "weightKg": 0.4,
-      "price": 7500,
-      "blurb": "Spin-on filter matched to the 1GR, 2TR and 1NZ engine families.",
-      "description": "OEM-grade spin-on oil filter with an anti-drainback valve so oil pressure comes up quickly on start. Fits common Toyota and Lexus four- and six-cylinder engines, including Corolla, Camry, RAV4 and Hilux variants. We confirm the exact engine code before dispatch.",
-      "tags": [
-        "OEM-grade",
-        "Fitment-checked"
-      ],
-      "featured": true,
-      "available": true
-    },
-    {
-      "id": "air-filter-panel",
-      "name": "Panel air filter — Corolla, Camry, RAV4",
-      "category": "engine",
-      "unit": "1 filter",
-      "weightKg": 0.5,
-      "price": 12500,
-      "blurb": "High-flow paper element with a tight seal against dust.",
-      "description": "Panel air filter with a moulded frame and a tight sealing lip, so dusty Lagos air is stopped at the filter instead of the engine. Matches the factory airbox on common Toyota saloons and SUVs. Replace at every other oil change if you drive on untarred roads.",
-      "tags": [
-        "OEM-grade",
-        "Panel"
-      ],
-      "available": true
-    },
-    {
-      "id": "iridium-spark-plugs",
-      "name": "Iridium spark plugs — set of 4",
-      "category": "engine",
-      "unit": "Set of 4",
-      "weightKg": 0.3,
-      "price": 38000,
-      "blurb": "Long-life iridium tips for a cleaner idle and easier starts.",
-      "description": "Iridium-tipped plugs with a fine centre electrode for a strong, consistent spark. Fit most four-cylinder petrol engines; we gap-check and match the heat range to your engine before the set leaves the counter. A tired plug set shows up first as rough idling and poor fuel economy.",
-      "tags": [
-        "Iridium",
-        "Set of 4"
-      ],
-      "badge": "Workshop pick",
-      "available": true
-    },
-    {
-      "id": "timing-belt-kit",
-      "name": "Timing belt kit with tensioner",
-      "category": "engine",
-      "unit": "Kit",
-      "weightKg": 2.4,
-      "price": 55000,
-      "blurb": "Belt, tensioner and idler in one box — the job done once.",
-      "description": "Complete timing belt kit with tensioner and idler bearing. Replacing the belt without the tensioner is false economy; this kit covers the parts that fail together. Fits common 1.8 and 2.0 petrol engines. Workshop fitting with timing marks checked is available at the same yard.",
-      "tags": [
-        "Kit",
-        "Preventive"
-      ],
-      "available": true
-    },
-    {
-      "id": "front-brake-pads",
-      "name": "Front brake pads — ceramic",
-      "category": "brakes",
-      "unit": "Axle set",
-      "weightKg": 2.1,
-      "price": 32000,
-      "blurb": "Low-dust ceramic pads that stay quiet in stop-go traffic.",
-      "description": "Ceramic front pads with shims and fitting hardware included. Low dust, low noise and consistent bite when the brakes are hot — useful in Lagos traffic. Sold as an axle set for both front wheels. We check disc thickness before recommending pads alone.",
-      "tags": [
-        "Ceramic",
-        "Axle set"
-      ],
-      "badge": "Best seller",
-      "featured": true,
-      "available": true
-    },
-    {
-      "id": "vented-brake-discs",
-      "name": "Vented brake discs — pair",
-      "category": "brakes",
-      "unit": "Pair",
-      "weightKg": 11.5,
-      "price": 68000,
-      "blurb": "Vented rotors that shed heat instead of warping.",
-      "description": "A matched pair of vented front discs, balanced and coated against surface rust. Vented rotors cool faster under repeated braking, which is what prevents the pedal pulsing that comes from warped discs. Pair them with new pads; we check hub run-out before fitting.",
-      "tags": [
-        "Vented",
-        "Pair"
-      ],
-      "available": true
-    },
-    {
-      "id": "gas-shock-absorbers",
-      "name": "Gas shock absorbers — pair",
-      "category": "brakes",
-      "unit": "Pair",
-      "weightKg": 8.6,
-      "price": 95000,
-      "blurb": "Gas-charged damping for a level ride and steadier corners.",
-      "description": "Gas-charged shock absorbers sold as a pair for one axle. Restore the ride height and body control that worn shocks quietly steal. Recommended when you see oil misting on the old units, cupped tyre wear or a floaty feel over speed bumps. Fitting and alignment available.",
-      "tags": [
-        "Gas-charged",
-        "Pair"
-      ],
-      "available": true
-    },
-    {
-      "id": "battery-70ah",
-      "name": "Maintenance-free battery 70Ah",
-      "category": "electrical",
-      "unit": "70 Ah",
-      "weightKg": 17.5,
-      "price": 135000,
-      "blurb": "Sealed battery with a 24-month warranty and free fitting.",
-      "description": "Sealed, maintenance-free 70Ah battery built for hot climates and short city trips. Enough reserve for air conditioning and accessories on a mid-size saloon or SUV. Fitted free at the counter with the charging system checked first, so a failing alternator does not kill the new battery.",
-      "tags": [
-        "70 Ah",
-        "24-month warranty"
-      ],
-      "badge": "Fitted free",
-      "featured": true,
-      "available": true
-    },
-    {
-      "id": "led-headlight-h4",
-      "name": "LED headlight bulbs H4 — pair",
-      "category": "electrical",
-      "unit": "Pair",
-      "weightKg": 0.2,
-      "price": 18500,
-      "blurb": "Bright, road-legal beam without the glare of cheap kits.",
-      "description": "H4 LED bulbs with a shielded beam pattern that keeps light on the road instead of in oncoming windscreens. Plug-and-play on most H4 housings, with a small ballast that tucks inside the headlight. Checked for beam cut-off before they leave the counter.",
-      "tags": [
-        "H4",
-        "Pair"
-      ],
-      "available": true
-    },
-    {
-      "id": "alternator-90a",
-      "name": "Alternator — 90A, common saloons",
-      "category": "electrical",
-      "unit": "1 unit",
-      "weightKg": 6.2,
-      "price": 145000,
-      "blurb": "Reconditioned to spec, tested before it is boxed.",
-      "description": "90-amp alternator reconditioned with new bearings, regulator and brushes, then bench-tested for output and ripple. Fits common saloon and small-SUV engines. We test your charging circuit first to confirm the alternator is the fault, not a wiring or battery problem.",
-      "tags": [
-        "90 A",
-        "Reconditioned"
-      ],
-      "available": true
-    },
-    {
-      "id": "wiper-blades-pair",
-      "name": "Wiper blades — pair, 24\" + 18\"",
-      "category": "body",
-      "unit": "Pair",
-      "weightKg": 0.3,
-      "price": 9500,
-      "blurb": "Silicone-edged blades that clear a rainy windscreen in one pass.",
-      "description": "A matched 24-inch and 18-inch pair with silicone edges and a rigid spine, so they keep pressure across the screen instead of chattering. Fits most saloons and compact SUVs. We fit them at the counter in a couple of minutes.",
-      "tags": [
-        "Pair",
-        "All-weather"
-      ],
-      "available": true
-    },
-    {
-      "id": "side-mirror-right",
-      "name": "Side mirror assembly — right",
-      "category": "body",
-      "unit": "1 unit",
-      "weightKg": 1.4,
-      "price": 28000,
-      "blurb": "Power mirror with heated glass, matched by model.",
-      "description": "Right-side power mirror assembly with heated glass and a primed housing ready for paint. Matches common Japanese saloons and SUVs by model year; send the plate and we confirm the connector and glass shape. Fitting and paint matching can be booked with the workshop.",
-      "tags": [
-        "Power",
-        "Right side"
-      ],
-      "available": true
-    },
-    {
-      "id": "coolant-5l",
-      "name": "Long-life coolant — 5 L",
-      "category": "oils",
-      "unit": "5 L",
-      "weightKg": 5.2,
-      "price": 15000,
-      "blurb": "Pre-mixed, no dilution guesswork. Protects against rust and boil-over.",
-      "description": "Pre-mixed long-life coolant ready to pour, with corrosion inhibitors for mixed-metal engines. Correct for most Japanese and Korean cars; do not mix colours without checking. We test coolant strength and check for leaks before recommending a flush.",
-      "tags": [
-        "Pre-mixed",
-        "5 L"
-      ],
-      "available": true
-    },
-    {
-      "id": "brake-fluid-dot4",
-      "name": "Brake fluid DOT 4 — 1 L",
-      "category": "oils",
-      "unit": "1 L",
-      "weightKg": 1.1,
-      "price": 6500,
-      "blurb": "Sealed DOT 4 for a firm pedal and a clean hydraulic system.",
-      "description": "Sealed DOT 4 brake fluid with a high wet boiling point for humid climates. Brake fluid absorbs water over time, which softens the pedal and corrodes calipers; replace every two years. We bleed the system properly when fitting, not just top up the reservoir.",
-      "tags": [
-        "DOT 4",
-        "Sealed"
-      ],
-      "available": true
-    },
-    {
-      "id": "atf-4l",
-      "name": "Automatic transmission fluid — 4 L",
-      "category": "oils",
-      "unit": "4 L",
-      "weightKg": 3.9,
-      "price": 42000,
-      "blurb": "The right ATF for smoother shifts, not a universal guess.",
-      "description": "Automatic transmission fluid matched to common Japanese and Korean gearboxes. Fresh fluid restores smooth shifting and protects the valve body from the heat of Lagos traffic. Send the plate so we confirm the correct specification — the wrong ATF does more harm than old fluid.",
-      "tags": [
-        "ATF",
-        "4 L"
-      ],
-      "available": true
-    }
-  ],
-  "services": [
-    {
-      "id": "diagnostics",
-      "name": "Computer diagnostics",
-      "blurb": "Plug-in scan and a plain-English read of what the car is actually complaining about.",
-      "description": "Full OBD scan with live sensor data, so we can separate a real fault from a warning light that was reset without a repair. You get a printed fault report and advice on what to fix first. If no repair is needed, you pay for the diagnosis and nothing else.",
-      "priceFrom": 15000,
-      "duration": "45–60 min",
-      "includes": [
-        "Full OBD scan",
-        "Live sensor checks",
-        "Printed fault report",
-        "Advice before any repair"
-      ],
-      "badge": "Start here",
-      "available": true,
-      "image": "images/service-diagnostics.webp"
-    },
-    {
-      "id": "full-service",
-      "name": "Full service & inspection",
-      "blurb": "Oil, filters, fluids and a 40-point check — the service that prevents the big bill.",
-      "description": "The standard workshop service: drain and replace engine oil, fit a new oil filter, check air and cabin filters, top up fluids and run a 40-point inspection covering brakes, suspension, tyres, lights, belts and leaks. You get the findings in writing before any extra work is quoted.",
-      "priceFrom": 45000,
-      "duration": "3–4 hours",
-      "includes": [
-        "Engine oil & filter",
-        "Air & cabin filter check",
-        "40-point inspection",
-        "Fluids topped up"
-      ],
-      "badge": "Most booked",
-      "available": true,
-      "image": "images/service-workshop.webp"
-    },
-    {
-      "id": "brake-service",
-      "name": "Brake service",
-      "blurb": "Pads, discs, fluid and a road test — brakes that feel the same every day.",
-      "description": "Inspection of pads, discs, calipers, hoses and fluid, followed by replacement of what is actually worn. We measure disc thickness rather than guessing, bleed the hydraulics properly and road-test the car before handover. Parts can be supplied from our counter or fitted if you bring your own.",
-      "priceFrom": 25000,
-      "duration": "2–3 hours",
-      "includes": [
-        "Pad & disc measurement",
-        "Fitting",
-        "Brake fluid check",
-        "Road test"
-      ],
-      "available": true,
-      "image": "images/cat-brakes.webp"
-    },
-    {
-      "id": "ac-service",
-      "name": "AC regas & repair",
-      "blurb": "Cold air again — leak test first, gas second, so it lasts the season.",
-      "description": "Air-conditioning service with a pressure leak test before any gas goes in. We replace the cabin filter, regas to the correct charge and measure vent temperature. If there is a leak in the condenser or lines, we quote the repair instead of topping up a system that will lose it again.",
-      "priceFrom": 30000,
-      "duration": "2–4 hours",
-      "includes": [
-        "Leak test",
-        "Regas",
-        "Cabin filter",
-        "Vent temperature check"
-      ],
-      "available": true,
-      "image": "images/service-ac.webp"
-    },
-    {
-      "id": "suspension-steering",
-      "name": "Suspension & steering",
-      "blurb": "Shocks, bushings, links and alignment for a car that tracks straight.",
-      "description": "Road test first, then a check of shocks, struts, bushings, ball joints, tie rods and steering play. We replace only the worn parts, then set the alignment so the car tracks straight and the tyres wear evenly. Common after pothole season or a heavy knock.",
-      "priceFrom": 40000,
-      "duration": "3–5 hours",
-      "includes": [
-        "Road test & inspection",
-        "Shock & strut replacement",
-        "Bushing & link check",
-        "Wheel alignment"
-      ],
-      "available": true,
-      "image": "images/service-workshop.webp"
-    },
-    {
-      "id": "auto-electrical",
-      "name": "Auto electrical",
-      "blurb": "Battery, alternator, starter and the wiring faults that stop a car starting.",
-      "description": "Charging and starting diagnosis with a battery load test, alternator output check and voltage-drop testing on the wiring. We repair or replace what has failed and clean up the earthing that causes so many mystery faults. Parts are available from the counter the same day.",
-      "priceFrom": 20000,
-      "duration": "1–3 hours",
-      "includes": [
-        "Battery & charging test",
-        "Starter & alternator diagnosis",
-        "Wiring repair",
-        "Fitting"
-      ],
-      "available": true,
-      "image": "images/service-diagnostics.webp"
-    },
-    {
-      "id": "tyres-alignment",
-      "name": "Tyre fitting & alignment",
-      "blurb": "Fitting, balancing and alignment — no shimmy at speed, no uneven wear.",
-      "description": "Tyre mounting and balancing with the wheels torqued to spec, then a four-wheel alignment check. We also repair punctures properly from the inside where it is safe and tell you honestly when a tyre is past saving. Bring your own tyres or buy from the counter.",
-      "priceFrom": 12000,
-      "duration": "45–90 min",
-      "includes": [
-        "Fitting & balancing",
-        "Puncture repair",
-        "Wheel alignment",
-        "Pressure set"
-      ],
-      "available": true,
-      "image": "images/service-tyres.webp"
-    },
-    {
-      "id": "bodywork-paint",
-      "name": "Bodywork & paint",
-      "blurb": "Dents, panels and paint matched to the car, not to a colour chart guess.",
-      "description": "Damage assessment and a written quote before work starts. We repair panels, prep and prime properly, then mix paint to the car's code and blend into the neighbouring panels so the repair does not show. Polish and finish included. Insurance jobs and private jobs both welcome.",
-      "priceFrom": 60000,
-      "duration": "By assessment",
-      "includes": [
-        "Damage assessment",
-        "Panel repair",
-        "Paint matching",
-        "Polish & finish"
-      ],
-      "available": true,
-      "image": "images/service-workshop.webp"
-    },
-    {
-      "id": "wash-detailing",
-      "name": "Wash & detailing",
-      "blurb": "A proper clean inside and out — the reset a tired car deserves.",
-      "description": "Hand wash with the grit rinsed first, wheels and arches cleaned, interior vacuumed and dashboard cared for. Add engine-bay cleaning, seat shampoo or a paint decontamination if the car needs it. Book a detailing slot and leave it with us for the morning.",
-      "priceFrom": 8000,
-      "duration": "1–3 hours",
-      "includes": [
-        "Exterior hand wash",
-        "Interior vacuum",
-        "Dashboard care",
-        "Tyre dressing"
-      ],
-      "available": true,
-      "image": "images/service-workshop.webp"
-    },
-    {
-      "id": "pre-purchase-inspection",
-      "name": "Pre-purchase inspection",
-      "blurb": "Do not buy blind. We check the car before your money moves.",
-      "description": "A used-car inspection for buyers: OBD scan, body and chassis check, paint-thickness readings, suspension and brake inspection, and a road test. You get a written report with photos and a clear buy, negotiate or walk-away verdict. Book the seller to bring the car to us.",
-      "priceFrom": 25000,
-      "duration": "60–90 min",
-      "includes": [
-        "OBD scan",
-        "Body & chassis check",
-        "Road test",
-        "Written report"
-      ],
-      "badge": "Buying used?",
-      "available": true,
-      "image": "images/service-diagnostics.webp"
-    }
-  ],
-  "vehicles": [
-    {
-      "id": "toyota-camry-2018",
-      "name": "2018 Toyota Camry SE",
-      "year": 2018,
-      "condition": "accident-free",
-      "mileage": "62,400 mi",
-      "engine": "2.5L I4",
-      "transmission": "Automatic (FWD)",
-      "price": 22500000,
-      "blurb": "Clean-title US Camry SE — one owner, serviced and shipped ready to register.",
-      "description": "A US dealer lease return bought at auction with a clean title and no accident history on the VIN report. Shipped, duty-paid and inspected at the Lekki yard: engine, transmission, suspension, AC, electricals and body. Anything the inspection finds is fixed at our workshop before handover. Viewing and test drive by appointment.",
-      "includes": [
-        "Customs duty cleared with papers",
-        "Clean-title VIN history report",
-        "Yard inspection and test drive",
-        "Registration and plate guidance"
-      ],
-      "badge": "Just arrived",
-      "available": true,
-      "image": "images/vehicle-camry.webp"
-    },
-    {
-      "id": "lexus-rx350-2019",
-      "name": "2019 Lexus RX 350 F Sport",
-      "year": 2019,
-      "condition": "accident-free",
-      "mileage": "54,300 mi",
-      "engine": "3.5L V6",
-      "transmission": "Automatic (AWD)",
-      "price": 48000000,
-      "blurb": "One-owner RX 350 F Sport, clean title, panoramic roof and full service history.",
-      "description": "Bought clean-title from a US lessor with the full service history and shipped duty-paid. The F Sport trim brings the sport seats, adaptive suspension and panoramic roof. The yard inspection covers engine, transmission, suspension, brakes, AC and electricals before handover.",
-      "includes": [
-        "Customs duty cleared with papers",
-        "Clean-title VIN history report",
-        "Yard inspection and test drive",
-        "Registration and plate guidance"
-      ],
-      "badge": "Low mileage",
-      "available": true,
-      "image": "images/vehicle-rx350.webp"
-    },
-    {
-      "id": "honda-accord-2017",
-      "name": "2017 Honda Accord Sport",
-      "year": 2017,
-      "condition": "accident-free",
-      "mileage": "78,900 mi",
-      "engine": "2.4L I4",
-      "transmission": "Automatic (CVT)",
-      "price": 18900000,
-      "blurb": "Clean-title daily driver with fresh service, new tyres and no accident history.",
-      "description": "A clean-title US Accord Sport with no accident history and a straight body. Serviced on arrival with fresh oil, filters and tyres, then inspected at the yard across engine, transmission, suspension, brakes, AC and electricals. A sensible first car or fleet addition, ready to register.",
-      "includes": [
-        "Customs duty cleared with papers",
-        "Clean-title VIN history report",
-        "Yard inspection and test drive",
-        "Registration and plate guidance"
-      ],
-      "available": true,
-      "image": "images/vehicle-accord.webp"
-    },
-    {
-      "id": "toyota-corolla-2016",
-      "name": "2016 Toyota Corolla LE",
-      "year": 2016,
-      "condition": "accidented",
-      "mileage": "81,200 mi",
-      "engine": "1.8L I4",
-      "transmission": "Automatic (FWD)",
-      "price": 9200000,
-      "blurb": "Salvage title, rear-quarter damage. Runs and drives; repair estimate included.",
-      "description": "Copart salvage car with rear-quarter panel damage. Engine, gearbox and airbags are intact and the car drives onto the yard. Sold as seen with the damage photos, the auction sheet and our workshop repair estimate — or we can quote and carry out the repair in-house before handover.",
-      "includes": [
-        "Customs duty cleared with papers",
-        "VIN history and auction sheet",
-        "Damage photos before payment",
-        "Repair estimate from our workshop"
-      ],
-      "badge": "Repair project",
-      "available": true,
-      "image": "images/vehicle-corolla.webp"
-    },
-    {
-      "id": "ford-explorer-2018",
-      "name": "2018 Ford Explorer XLT",
-      "year": 2018,
-      "condition": "accidented",
-      "mileage": "69,700 mi",
-      "engine": "3.5L V6",
-      "transmission": "Automatic (4WD)",
-      "price": 14500000,
-      "blurb": "Front-end collision damage, salvage title. Engine runs; full repair quote on request.",
-      "description": "Salvage Explorer with front-end collision damage: bonnet, grille, radiator support and one headlight. The engine starts and runs; the gearbox and cabin are intact. Priced for a rebuild, with the damage photos, auction sheet and our workshop estimate shared before payment.",
-      "includes": [
-        "Customs duty cleared with papers",
-        "VIN history and auction sheet",
-        "Damage photos before payment",
-        "Repair estimate from our workshop"
-      ],
-      "available": true,
-      "image": "images/vehicle-explorer.webp"
-    },
-    {
-      "id": "mercedes-c300-2015",
-      "name": "2015 Mercedes-Benz C300",
-      "year": 2015,
-      "condition": "accidented",
-      "mileage": "77,800 mi",
-      "engine": "2.0L Turbo",
-      "transmission": "Automatic (RWD)",
-      "price": 12800000,
-      "blurb": "Side-impact salvage. Starts and drives; priced for a careful rebuild.",
-      "description": "Salvage C300 with driver-side impact damage. Starts and drives; the cabin, drivetrain and electronics are intact. Sold with damage photos, the auction sheet and a repair estimate from our workshop so the rebuild budget is clear before you commit.",
-      "includes": [
-        "Customs duty cleared with papers",
-        "VIN history and auction sheet",
-        "Damage photos before payment",
-        "Repair estimate from our workshop"
-      ],
-      "available": true,
-      "image": "images/vehicle-c300.webp"
-    }
-  ],
+  "categories": [],
+  "products": [],
+  "services": [],
+  "vehicles": [],
   "coldRoom": {
     "eyebrow": "The Cold Room · Lekki",
     "title": "Ice, made on schedule.",
-    "body": "Our Lekki cold room runs around the clock on filtered water and a calibrated freeze cycle. Clear cubes, block ice and crushed ice by the bag — plus commercial ice machines for rent when you would rather make your own. Same yard as the parts counter and workshop.",
+    "body": "Our Lekki cold room runs around the clock on filtered water and a calibrated freeze cycle. Clear cubes, block ice and crushed ice by the bag — plus commercial ice machines for rent when you would rather make your own.",
     "image": "images/cold-ice.webp",
     "machineImage": "images/cold-machine.webp",
     "products": [
@@ -784,7 +215,7 @@
       "name": "Lagos Island",
       "eta": "Same day",
       "hubs": "Lekki · Ikoyi · Victoria Island · Ajah",
-      "note": "Parts before 12:00; ice drops all day."
+      "note": "Order before the zone cut-off for same-day ice."
     },
     {
       "code": "LM",
@@ -795,86 +226,86 @@
     },
     {
       "code": "NG",
-      "name": "Nationwide",
-      "eta": "2–4 days",
-      "hubs": "Abuja · Ibadan · Port Harcourt",
-      "note": "Parts by courier; workshop bookings are Lagos-only."
+      "name": "Scheduled",
+      "eta": "By arrangement",
+      "hubs": "Epe · Ibeju-Lekki · nationwide on request",
+      "note": "Scheduled drops and event contracts quoted individually."
     }
   ],
   "logistics": {
     "steps": [
       {
-        "title": "Tell us the car and the part",
-        "body": "Send the plate, VIN or model, plus the part name or number if you have it. A photo of the old part helps more than a guess."
+        "title": "Send the list and zone",
+        "body": "Tell us the bags or blocks you need and the delivery zone. For rentals, tell us the site and the output you need."
       },
       {
-        "title": "We confirm fitment and stock",
-        "body": "The counter checks the part against your car and tells you the price and when it can be ready — before you pay."
+        "title": "We confirm stock and cut-off",
+        "body": "The cold room checks stock, weighs your order and confirms the delivery or installation window before you pay."
       },
       {
-        "title": "Collect, fit or have it delivered",
-        "body": "Pick up at Lekki, book a workshop bay, or have the part dispatched. Ice orders follow their own same-day route."
+        "title": "Packed, sealed and dispatched",
+        "body": "Ice is bagged in food-grade liners and sealed; machines are delivered, installed and sanitised on site by our team."
       },
       {
-        "title": "Job card and warranty",
-        "body": "Every sale and repair gets an invoice and a warranty note. Keep it; it is what we honour if anything goes wrong."
+        "title": "Delivery note and account",
+        "body": "Every drop comes with a delivery note. Standing orders and trade accounts are invoiced monthly."
       }
     ],
     "faqs": [
       {
-        "q": "Are the parts genuine?",
-        "a": "Yes. We stock OEM parts and verified aftermarket brands we have used in the workshop ourselves. Every part comes with a receipt; electrical parts carry the manufacturer's warranty."
+        "q": "How fast can I get ice?",
+        "a": "Same-day across Lekki, Ikoyi, Victoria Island, Ajah and Sangotedo on orders before the zone cut-off; next-day to Ikeja and the mainland; scheduled drops to Epe and Ibeju-Lekki."
       },
       {
-        "q": "Can you fit a part I bought elsewhere?",
-        "a": "Usually yes. We inspect it first and tell you if it is wrong or unsafe before any labour starts. Fitting is charged by the job, not by the hour."
+        "q": "How is the ice packed?",
+        "a": "Every bag is weighed, packed in a food-grade liner and sealed before dispatch. Block ice is delivered whole unless you ask us to cut it."
       },
       {
-        "q": "Do you deliver parts outside Lagos?",
-        "a": "Yes, nationwide by courier in 2–4 days. Workshop services are Lagos-only, and ice stays on the island and mainland routes."
+        "q": "Do you rent ice machines?",
+        "a": "Yes. Three commercial cube machines from 40 kg to 150 kg per 24 hours. Rates include delivery, installation, sanitisation and the first service; minimum rental is three days."
       },
       {
-        "q": "How do I book a workshop service?",
-        "a": "Message us on WhatsApp with the car, the plate and what it is doing. We reply with a slot and a guide price; the final quote is confirmed after inspection."
+        "q": "What is the rental deposit?",
+        "a": "The deposit is refundable on return in good condition. It covers the machine and accessories; long-term and event contracts are quoted individually."
       },
       {
-        "q": "What warranty do you give?",
-        "a": "Parts carry the manufacturer's warranty, typically 6–24 months depending on the line. Workshop labour is warranted for 30 days on the work done."
+        "q": "Can I set up a standing order?",
+        "a": "Yes. Bars, hotels, kitchens and events can schedule daily or weekly drops. Ask for a cold room account on WhatsApp."
       },
       {
-        "q": "Do you sell to mechanics and fleets?",
-        "a": "Yes. Trade and fleet accounts get tiered pricing, monthly invoicing and priority bays and ice drops. Ask for a trade account on WhatsApp."
+        "q": "Do you deliver outside Lagos?",
+        "a": "Ice runs on the island and mainland routes; scheduled and nationwide drops are quoted individually. Machine rental is installed by our team within Lagos."
       },
       {
-        "q": "Where does the ice go?",
-        "a": "Same-day across Lekki, Ikoyi, Victoria Island, Ajah and Sangotedo; next-day to Ikeja and the mainland; scheduled drops to Epe and Ibeju-Lekki. Cut-off times are on the Cold Room page."
+        "q": "Which machines can I rent?",
+        "a": "Countertop 40 kg, mid-capacity 80 kg and commercial 150 kg per 24 hours. Each listing shows storage, power and current rates."
       },
       {
-        "q": "What are the ice-machine rental terms?",
-        "a": "Rentals run from three days. Rates include delivery, installation and sanitisation; the deposit is refundable on return in good condition. Long-term and event contracts are quoted individually."
+        "q": "How do I pay?",
+        "a": "Orders are confirmed on WhatsApp with a delivery window and a total. Payment is arranged with the cold room desk; nothing is charged on the site."
       }
     ],
     "packaging": [
-      "Every part checked against the plate or VIN before it leaves the counter",
-      "Boxed or padded with the invoice and warranty note inside",
-      "Fitting notes written on the job card where a workshop job is booked",
-      "Ice packed in food-grade liners, weighed and sealed before dispatch"
+      "Every bag weighed, food-grade lined and sealed before dispatch",
+      "Block ice delivered whole or cut to size on request",
+      "Machines deep-cleaned, sanitised and checked before handover",
+      "Delivery note with every drop; standing orders invoiced monthly"
     ],
     "restrictions": [
-      "Electrical parts cannot be returned once fitted or connected",
-      "Special-order parts need a deposit and are non-refundable once ordered",
-      "We will not fit a part that does not match the vehicle, even if you bring it",
-      "Workshop slots are held for two hours; late arrivals are rebooked"
+      "Same-day drops close at the zone cut-off; later orders move to the next window",
+      "Rental deposits are refundable on return in good condition",
+      "Machines must be installed on a suitable power supply; we check the site first",
+      "Event and standing-order changes need 24 hours’ notice"
     ]
   },
   "about": {
-    "title": "Parts, service and ice — one express stop.",
-    "body": "ICE XPRESS started at the parts counter and grew into the workshop behind it. Today the same Lekki yard stocks genuine parts, books service jobs, and runs a 24-hour cold room for ice and machine rental. One team, one standard: check it, fit it properly, log it, honour it.",
+    "title": "Cold room, ice and machines — one express stop.",
+    "body": "ICE XPRESS runs a 24-hour cold room in Lekki. We bag clear, block and crushed ice for bars, kitchens, events and seafood counters — and rent commercial ice machines to businesses that would rather make their own. One team, one standard: weigh it, seal it, deliver it cold.",
     "points": [
-      "Fitment verified against your plate or VIN, not a guess",
-      "Workshop quotes approved on WhatsApp before work starts",
-      "Same-day ice and machine rental from the same hub",
-      "Trade and fleet accounts with one monthly invoice"
+      "Same-day ice on orders before the zone cut-off",
+      "Every bag weighed and sealed in a food-grade liner",
+      "Machine rental with installation, sanitisation and service",
+      "Standing orders for bars, hotels and kitchens"
     ]
   }
 }
