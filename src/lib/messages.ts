@@ -46,7 +46,7 @@ export function vehicleEnquiryMessage(content: SiteContent, vehicle: Vehicle, mo
   return [
     `Hello ${content.brand.name}, I am interested in this shipped vehicle:`,
     '',
-    `Vehicle: ${vehicle.name} (${vehicle.year})`,
+    `Vehicle: ${vehicle.name}`,
     `Condition: ${condition} · ${vehicle.mileage}`,
     `Price: ${money.price(vehicle.price)} (duty cleared)`,
     'Viewing day: ',
