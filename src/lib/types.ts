@@ -61,6 +61,25 @@ export interface Service {
   image?: string
 }
 
+export type VehicleCondition = 'accident-free' | 'accidented'
+
+export interface Vehicle {
+  id: string
+  name: string
+  year: number
+  condition: VehicleCondition
+  mileage: string
+  engine: string
+  transmission: string
+  price: number
+  blurb: string
+  description: string
+  includes: string[]
+  badge?: string
+  available: boolean
+  image?: string
+}
+
 export interface Market {
   code: string
   name: string
@@ -114,6 +133,7 @@ export interface SiteContent {
   categories: Category[]
   products: Product[]
   services: Service[]
+  vehicles: Vehicle[]
   coldRoom: {
     eyebrow: string
     title: string

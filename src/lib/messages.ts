@@ -1,4 +1,4 @@
-import type { IceProduct, Rental, Service, SiteContent } from './types'
+import type { IceProduct, Rental, Service, SiteContent, Vehicle } from './types'
 
 interface Money {
   price: (amount: number) => string
@@ -38,6 +38,21 @@ export function serviceBookingMessage(content: SiteContent, service: Service, mo
     'Preferred day: ',
     'What the car is doing: ',
     'Name: ',
+  ].join('\n')
+}
+
+export function vehicleEnquiryMessage(content: SiteContent, vehicle: Vehicle, money: Money): string {
+  const condition = vehicle.condition === 'accident-free' ? 'Accident-free' : 'Accidented'
+  return [
+    `Hello ${content.brand.name}, I am interested in this shipped vehicle:`,
+    '',
+    `Vehicle: ${vehicle.name} (${vehicle.year})`,
+    `Condition: ${condition} · ${vehicle.mileage}`,
+    `Price: ${money.price(vehicle.price)} (duty cleared)`,
+    'Viewing day: ',
+    'Trade-in (if any): ',
+    'Name: ',
+    'Questions: ',
   ].join('\n')
 }
 

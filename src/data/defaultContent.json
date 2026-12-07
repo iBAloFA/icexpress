@@ -516,6 +516,131 @@
       "image": "images/service-diagnostics.webp"
     }
   ],
+  "vehicles": [
+    {
+      "id": "toyota-camry-2018",
+      "name": "2018 Toyota Camry SE",
+      "year": 2018,
+      "condition": "accident-free",
+      "mileage": "62,400 mi",
+      "engine": "2.5L I4",
+      "transmission": "Automatic (FWD)",
+      "price": 22500000,
+      "blurb": "Clean-title US Camry SE — one owner, serviced and shipped ready to register.",
+      "description": "A US dealer lease return bought at auction with a clean title and no accident history on the VIN report. Shipped, duty-paid and inspected at the Lekki yard: engine, transmission, suspension, AC, electricals and body. Anything the inspection finds is fixed at our workshop before handover. Viewing and test drive by appointment.",
+      "includes": [
+        "Customs duty cleared with papers",
+        "Clean-title VIN history report",
+        "Yard inspection and test drive",
+        "Registration and plate guidance"
+      ],
+      "badge": "Just arrived",
+      "available": true,
+      "image": "images/vehicle-camry.webp"
+    },
+    {
+      "id": "lexus-rx350-2019",
+      "name": "2019 Lexus RX 350 F Sport",
+      "year": 2019,
+      "condition": "accident-free",
+      "mileage": "54,300 mi",
+      "engine": "3.5L V6",
+      "transmission": "Automatic (AWD)",
+      "price": 48000000,
+      "blurb": "One-owner RX 350 F Sport, clean title, panoramic roof and full service history.",
+      "description": "Bought clean-title from a US lessor with the full service history and shipped duty-paid. The F Sport trim brings the sport seats, adaptive suspension and panoramic roof. The yard inspection covers engine, transmission, suspension, brakes, AC and electricals before handover.",
+      "includes": [
+        "Customs duty cleared with papers",
+        "Clean-title VIN history report",
+        "Yard inspection and test drive",
+        "Registration and plate guidance"
+      ],
+      "badge": "Low mileage",
+      "available": true,
+      "image": "images/vehicle-rx350.webp"
+    },
+    {
+      "id": "honda-accord-2017",
+      "name": "2017 Honda Accord Sport",
+      "year": 2017,
+      "condition": "accident-free",
+      "mileage": "78,900 mi",
+      "engine": "2.4L I4",
+      "transmission": "Automatic (CVT)",
+      "price": 18900000,
+      "blurb": "Clean-title daily driver with fresh service, new tyres and no accident history.",
+      "description": "A clean-title US Accord Sport with no accident history and a straight body. Serviced on arrival with fresh oil, filters and tyres, then inspected at the yard across engine, transmission, suspension, brakes, AC and electricals. A sensible first car or fleet addition, ready to register.",
+      "includes": [
+        "Customs duty cleared with papers",
+        "Clean-title VIN history report",
+        "Yard inspection and test drive",
+        "Registration and plate guidance"
+      ],
+      "available": true,
+      "image": "images/vehicle-accord.webp"
+    },
+    {
+      "id": "toyota-corolla-2016",
+      "name": "2016 Toyota Corolla LE",
+      "year": 2016,
+      "condition": "accidented",
+      "mileage": "81,200 mi",
+      "engine": "1.8L I4",
+      "transmission": "Automatic (FWD)",
+      "price": 9200000,
+      "blurb": "Salvage title, rear-quarter damage. Runs and drives; repair estimate included.",
+      "description": "Copart salvage car with rear-quarter panel damage. Engine, gearbox and airbags are intact and the car drives onto the yard. Sold as seen with the damage photos, the auction sheet and our workshop repair estimate — or we can quote and carry out the repair in-house before handover.",
+      "includes": [
+        "Customs duty cleared with papers",
+        "VIN history and auction sheet",
+        "Damage photos before payment",
+        "Repair estimate from our workshop"
+      ],
+      "badge": "Repair project",
+      "available": true,
+      "image": "images/vehicle-corolla.webp"
+    },
+    {
+      "id": "ford-explorer-2018",
+      "name": "2018 Ford Explorer XLT",
+      "year": 2018,
+      "condition": "accidented",
+      "mileage": "69,700 mi",
+      "engine": "3.5L V6",
+      "transmission": "Automatic (4WD)",
+      "price": 14500000,
+      "blurb": "Front-end collision damage, salvage title. Engine runs; full repair quote on request.",
+      "description": "Salvage Explorer with front-end collision damage: bonnet, grille, radiator support and one headlight. The engine starts and runs; the gearbox and cabin are intact. Priced for a rebuild, with the damage photos, auction sheet and our workshop estimate shared before payment.",
+      "includes": [
+        "Customs duty cleared with papers",
+        "VIN history and auction sheet",
+        "Damage photos before payment",
+        "Repair estimate from our workshop"
+      ],
+      "available": true,
+      "image": "images/vehicle-explorer.webp"
+    },
+    {
+      "id": "mercedes-c300-2015",
+      "name": "2015 Mercedes-Benz C300",
+      "year": 2015,
+      "condition": "accidented",
+      "mileage": "77,800 mi",
+      "engine": "2.0L Turbo",
+      "transmission": "Automatic (RWD)",
+      "price": 12800000,
+      "blurb": "Side-impact salvage. Starts and drives; priced for a careful rebuild.",
+      "description": "Salvage C300 with driver-side impact damage. Starts and drives; the cabin, drivetrain and electronics are intact. Sold with damage photos, the auction sheet and a repair estimate from our workshop so the rebuild budget is clear before you commit.",
+      "includes": [
+        "Customs duty cleared with papers",
+        "VIN history and auction sheet",
+        "Damage photos before payment",
+        "Repair estimate from our workshop"
+      ],
+      "available": true,
+      "image": "images/vehicle-c300.webp"
+    }
+  ],
   "coldRoom": {
     "eyebrow": "The Cold Room · Lekki",
     "title": "Ice, made on schedule.",

@@ -2,7 +2,16 @@ import { createContext, useContext } from 'react'
 import type { RepoConfig } from '../lib/github'
 import type { SiteContent } from '../lib/types'
 
-export type AdminTab = 'overview' | 'site' | 'parts' | 'services' | 'cold' | 'rentals' | 'logistics' | 'advanced'
+export type AdminTab =
+  | 'overview'
+  | 'site'
+  | 'parts'
+  | 'vehicles'
+  | 'services'
+  | 'cold'
+  | 'rentals'
+  | 'logistics'
+  | 'advanced'
 
 export interface AdminContextValue {
   draft: SiteContent

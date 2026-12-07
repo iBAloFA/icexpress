@@ -1270,6 +1270,214 @@ h3 em {
   margin: 14px 0 18px;
 }
 
+/* ---------- vehicles ---------- */
+
+.vehicle-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.vehicle-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(16px, 2.2vw, 26px);
+}
+
+.vehicle-grid > .reveal {
+  display: flex;
+}
+
+.vehicle-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  transition:
+    transform 0.35s var(--ease),
+    box-shadow 0.35s var(--ease),
+    border-color 0.35s var(--ease);
+}
+
+.vehicle-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--line-strong);
+  box-shadow: var(--shadow-sm);
+}
+
+.vehicle-card__media {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--paper-deep);
+}
+
+.vehicle-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s var(--ease);
+}
+
+.vehicle-card:hover .vehicle-card__media img {
+  transform: scale(1.04);
+}
+
+.condition {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 0.6rem;
+  font-weight: 750;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: var(--moss);
+  color: var(--paper);
+}
+
+.condition--accidented {
+  background: var(--ember);
+}
+
+.vehicle-card__media .condition {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+}
+
+.vehicle-card__badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 0.6rem;
+  font-weight: 750;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.vehicle-card__sold {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(20, 24, 19, 0.55);
+  color: var(--paper);
+  font-size: 0.72rem;
+  font-weight: 750;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.vehicle-card__body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px 22px 22px;
+}
+
+.vehicle-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  font-size: 0.76rem;
+  font-weight: 650;
+  color: var(--muted);
+}
+
+.vehicle-card h3 {
+  margin: 0;
+  font-size: 1.16rem;
+}
+
+.vehicle-card h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.vehicle-card h3 a:hover {
+  color: var(--ember);
+}
+
+.vehicle-card__blurb {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.vehicle-card__foot {
+  margin-top: auto;
+  padding-top: 6px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.vehicle-card__price {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.vehicle-card__price strong {
+  font-size: 1.02rem;
+}
+
+.vehicle-card__price small {
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.vehicle-card.is-soldout .vehicle-card__price strong {
+  color: var(--muted);
+}
+
+.product-detail__cond {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 2;
+}
+
+.vehicle-includes {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.vehicle-includes li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.vehicle-includes svg {
+  color: var(--ember);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
 /* ---------- steps ---------- */
 
 .steps {
@@ -4330,7 +4538,7 @@ h3 em {
 
 .overview-stats {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
   gap: 12px;
 }
 
@@ -4810,12 +5018,12 @@ h3 em {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .inventory {
-    grid-template-columns: 290px minmax(0, 1fr);
+  .vehicle-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 
-  .overview-stats {
-    grid-template-columns: repeat(2, 1fr);
+  .inventory {
+    grid-template-columns: 290px minmax(0, 1fr);
   }
 }
 
@@ -5070,6 +5278,10 @@ h3 em {
   }
 
   .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .vehicle-grid {
     grid-template-columns: 1fr;
   }
 

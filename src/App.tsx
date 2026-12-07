@@ -8,6 +8,8 @@ import Home from './pages/Home'
 import Parts from './pages/Parts'
 import ProductPage from './pages/ProductPage'
 import Services from './pages/Services'
+import VehiclePage from './pages/VehiclePage'
+import Vehicles from './pages/Vehicles'
 
 function NotFound() {
   return (
@@ -17,7 +19,7 @@ function NotFound() {
         404
       </p>
       <h1>That page is not on the shelf.</h1>
-      <p>The link may be old. The parts catalogue, workshop, cold room and delivery pages are all one click away.</p>
+      <p>The link may be old. The parts catalogue, vehicles, workshop, cold room and delivery pages are all one click away.</p>
       <div className="empty-page__ctas">
         <Link to="/" className="btn btn--primary">
           Back home
@@ -39,6 +41,8 @@ export default function App() {
         <Route path="/parts" element={<Parts />} />
         <Route path="/parts/:id" element={<ProductPage />} />
         <Route path="/services" element={<Services />} />
+        <Route path="/vehicles" element={<Vehicles />} />
+        <Route path="/vehicles/:id" element={<VehiclePage />} />
         <Route path="/cold-room" element={<ColdRoom />} />
         <Route path="/delivery" element={<Delivery />} />
         <Route path="/contact" element={<Contact />} />

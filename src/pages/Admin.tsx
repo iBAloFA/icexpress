@@ -13,11 +13,13 @@ import PartsAdmin from '../admin/PartsAdmin'
 import RentalsAdmin from '../admin/RentalsAdmin'
 import ServicesAdmin from '../admin/ServicesAdmin'
 import SiteAdmin from '../admin/SiteAdmin'
+import VehiclesAdmin from '../admin/VehiclesAdmin'
 import { errorMessage } from '../admin/utils'
 import {
   AlertTriangle,
   ArrowRight,
   Box,
+  Car,
   Check,
   ExternalLink,
   FileText,
@@ -44,7 +46,7 @@ const clone = (value: SiteContent): SiteContent => JSON.parse(JSON.stringify(val
 function normalizeContent(value: unknown): SiteContent {
   const remote = (value && typeof value === 'object' ? value : {}) as Partial<SiteContent>
   const content: SiteContent = { ...(seed as SiteContent), ...remote }
-  const arrays = ['products', 'services', 'rentals', 'markets', 'stats', 'features', 'categories'] as const
+  const arrays = ['products', 'services', 'vehicles', 'rentals', 'markets', 'stats', 'features', 'categories'] as const
   for (const key of arrays) {
     if (!Array.isArray(content[key])) Object.assign(content, { [key]: (seed as SiteContent)[key] })
   }
@@ -74,6 +76,7 @@ const TABS: { id: AdminTab; label: string; short: string; icon: React.ReactNode 
   { id: 'overview', label: 'Overview', short: 'Overview', icon: <LayoutGrid size={17} /> },
   { id: 'site', label: 'Site & contact', short: 'Site', icon: <Settings size={17} /> },
   { id: 'parts', label: 'Parts inventory', short: 'Parts', icon: <Box size={17} /> },
+  { id: 'vehicles', label: 'Shipped vehicles', short: 'Vehicles', icon: <Car size={17} /> },
   { id: 'services', label: 'Workshop services', short: 'Services', icon: <Sparkles size={17} /> },
   { id: 'cold', label: 'Cold room', short: 'Cold room', icon: <Snowflake size={17} /> },
   { id: 'rentals', label: 'Machine rentals', short: 'Rentals', icon: <Globe size={17} /> },
@@ -85,6 +88,7 @@ const BLURBS: Record<AdminTab, string> = {
   overview: 'Publish status, storefront health and repository details.',
   site: 'Brand, contact channels, currency rates and homepage copy.',
   parts: 'Add, edit and retire parts. Changes go live when you publish.',
+  vehicles: 'Shipped stock, condition, landed prices and what is included.',
   services: 'Workshop menu, guide prices, durations and inclusions.',
   cold: 'Ice products, delivery zones and the cold room intro.',
   rentals: 'Machine specs, rates, deposits and what is included.',
@@ -429,6 +433,7 @@ export default function Admin() {
             )}
             {tab === 'site' && <SiteAdmin />}
             {tab === 'parts' && <PartsAdmin />}
+            {tab === 'vehicles' && <VehiclesAdmin />}
             {tab === 'services' && <ServicesAdmin />}
             {tab === 'cold' && <ColdAdmin />}
             {tab === 'rentals' && <RentalsAdmin />}
@@ -476,6 +481,7 @@ function Overview({
   const liveLines = draft.products.filter((product) => product.available).length
   const featured = draft.products.filter((product) => product.featured).length
   const liveServices = draft.services.filter((service) => service.available).length
+  const liveVehicles = draft.vehicles.filter((vehicle) => vehicle.available).length
   const iceLive = draft.coldRoom.products.filter((product) => product.available).length
   const machines = draft.rentals.filter((rental) => rental.available).length
 
@@ -504,12 +510,16 @@ function Overview({
   if (liveServices === 0) {
     warnings.push({ text: 'No workshop services are available, so the booking cards are empty.', tab: 'services' })
   }
+  if (liveVehicles === 0) {
+    warnings.push({ text: 'No vehicles are marked available, so the shipped-stock pages are empty.', tab: 'vehicles' })
+  }
   if (!draft.contact.address) {
     warnings.push({ text: 'No hub address is shown on the contact page.', tab: 'site' })
   }
 
   const stats = [
     { label: 'Part lines', value: `${liveLines} / ${draft.products.length}`, note: 'live / total', tab: 'parts' as AdminTab, icon: <Box size={18} /> },
+    { label: 'Vehicles', value: `${liveVehicles} / ${draft.vehicles.length}`, note: 'in stock / total', tab: 'vehicles' as AdminTab, icon: <Car size={18} /> },
     { label: 'Services', value: `${liveServices} / ${draft.services.length}`, note: 'bookable / total', tab: 'services' as AdminTab, icon: <Sparkles size={18} /> },
     { label: 'Ice lines', value: String(iceLive), note: 'available now', tab: 'cold' as AdminTab, icon: <Snowflake size={18} /> },
     { label: 'Rentals', value: String(machines), note: 'machines ready', tab: 'rentals' as AdminTab, icon: <Globe size={18} /> },
@@ -630,6 +640,9 @@ function Overview({
             <div className="quick-links">
               <button type="button" onClick={() => goTab('parts')}>
                 Parts <ArrowRight size={13} />
+              </button>
+              <button type="button" onClick={() => goTab('vehicles')}>
+                Vehicles <ArrowRight size={13} />
               </button>
               <button type="button" onClick={() => goTab('services')}>
                 Services <ArrowRight size={13} />

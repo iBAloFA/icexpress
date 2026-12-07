@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import ProductCard from '../components/ProductCard'
+import VehicleCard from '../components/VehicleCard'
 import { Accordion, Reveal, SectionHead } from '../components/ui'
 import {
   ArrowRight,
@@ -21,15 +22,22 @@ const FEATURE_ICONS = [ShieldCheck, Sparkles, Thermometer, Truck]
 
 export default function Home() {
   const { content, price } = useSite()
-  const { hero, stats, features, categories, products, services, coldRoom, markets, logistics, about } = content
+  const { hero, stats, features, categories, products, services, vehicles, coldRoom, markets, logistics, about } =
+    content
   const featured = products.filter((product) => product.featured && product.available).slice(0, 4)
   const fallback = products.filter((product) => product.available).slice(0, 4)
   const picks = featured.length >= 4 ? featured : [...featured, ...fallback].slice(0, 4)
   const servicePicks = services.filter((service) => service.available).slice(0, 3)
+  const liveVehicles = vehicles.filter((vehicle) => vehicle.available)
+  const vehiclePicks = [
+    ...liveVehicles.filter((vehicle) => vehicle.condition === 'accident-free').slice(0, 2),
+    ...liveVehicles.filter((vehicle) => vehicle.condition === 'accidented').slice(0, 1),
+  ]
   const ticker = [
     ...categories.map((category) => category.name),
     'Genuine parts',
     'Fitment checked',
+    'Shipped vehicles',
     'Workshop bays',
     'Same-day ice',
   ]
@@ -177,16 +185,38 @@ export default function Home() {
 
       <section className="section container">
         <SectionHead
-          eyebrow="Workshop menu"
-          title="Fixing it properly"
-          accent="is the whole point."
-          body="Guide prices cover labour; parts are quoted from the counter and approved before fitting. Book on WhatsApp with your plate and what the car is doing."
+          eyebrow="Shipped stock"
+          title="Foreign used,"
+          accent="ready to move."
+          body="Clean-title and accidented vehicles shipped from the US and Canada, duty cleared and inspected at the Lekki yard. Condition is disclosed before you pay."
           action={
-            <Link to="/services" className="btn btn--ghost">
-              All {services.length} services <ArrowRight size={16} />
+            <Link to="/vehicles" className="btn btn--ghost">
+              All {vehicles.length} vehicles <ArrowRight size={16} />
             </Link>
           }
         />
+        <div className="vehicle-grid">
+          {vehiclePicks.map((vehicle, index) => (
+            <Reveal key={vehicle.id} delay={index * 60}>
+              <VehicleCard vehicle={vehicle} />
+            </Reveal>
+          ))}
+        </div>
+      </section>
+
+      <section className="section section--paper">
+        <div className="container">
+          <SectionHead
+            eyebrow="Workshop menu"
+            title="Fixing it properly"
+            accent="is the whole point."
+            body="Guide prices cover labour; parts are quoted from the counter and approved before fitting. Book on WhatsApp with your plate and what the car is doing."
+            action={
+              <Link to="/services" className="btn btn--ghost">
+                All {services.length} services <ArrowRight size={16} />
+              </Link>
+            }
+          />
         <div className="service-grid service-grid--home">
           {servicePicks.map((service, index) => {
             const href = waHref(content.contact.whatsapp, serviceBookingMessage(content, service, { price }))
@@ -212,6 +242,7 @@ export default function Home() {
               </Reveal>
             )
           })}
+          </div>
         </div>
       </section>
 

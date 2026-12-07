@@ -1,6 +1,6 @@
 # ICE XPRESS — auto parts, vehicle services, cold room & admin
 
-A production storefront for **ICE XPRESS**: genuine auto parts and workshop services in Lekki, Lagos, delivered across Lagos and nationwide — alongside a 24/7 cold room selling ice and renting ice machines. The whole site — copy, parts, service menu, prices, ice lines, rentals, delivery zones and FAQs — is editable from a built-in admin panel that publishes straight to this repository. There is no server to run.
+A production storefront for **ICE XPRESS**: genuine auto parts and workshop services in Lekki, Lagos, delivered across Lagos and nationwide — plus shipped foreign-used vehicles (accident-free and accidented) sold with disclosed condition, alongside a 24/7 cold room selling ice and renting ice machines. The whole site — copy, parts, vehicles, service menu, prices, ice lines, rentals, delivery zones and FAQs — is editable from a built-in admin panel that publishes straight to this repository. There is no server to run.
 
 ## Stack
 
@@ -26,6 +26,7 @@ npm run preview  # serve the production build
 - `hero`, `stats`, `features`
 - `categories[]`, `products[]` (parts; prices stored in **Naira**)
 - `services[]` (workshop menu: guide price, duration, includes)
+- `vehicles[]` (shipped foreign-used cars: accident-free or accidented, mileage, engine, transmission, price, disclosure)
 - `coldRoom` (copy, ice lines, delivery zones), `rentals[]`
 - `markets[]`, `logistics` (steps, FAQs, delivery/fitting notes), `about`
 
@@ -46,6 +47,7 @@ What the admin can do:
 - Edit brand, announcement, contact details, currency rates, hero, stats, features and about copy
 - Add, edit, duplicate, reorder-by-search and delete parts; upload product images
 - Manage the workshop service menu (guide price, duration, what is included, availability)
+- Manage shipped vehicles (condition: accident-free or accidented, mileage, engine, transmission, price, photos, availability)
 - Manage cold-room copy, ice lines, delivery zones and machine rentals
 - Edit logistics steps, delivery markets, FAQs, handover and fitment rules
 - Paste raw JSON in **Advanced JSON** and validate before applying
@@ -85,6 +87,7 @@ One-time setup after the repository exists:
 | --- | --- |
 | `/` | Home |
 | `/parts`, `/parts/:id` | Parts catalogue, part detail |
+| `/vehicles`, `/vehicles/:id` | Shipped foreign-used vehicles (accident-free & accidented), vehicle detail |
 | `/services` | Workshop service menu |
 | `/cold-room` | Ice & cold room, machine rentals |
 | `/delivery` | Delivery, fitting and zones |
@@ -99,7 +102,7 @@ public/data/content.json      live content (edited by the admin)
 public/images/                site imagery (WebP) + uploads/
 public/favicon.svg
 src/components/               layout, UI primitives, icons, product card
-src/pages/                    Home, Parts, ProductPage, Services, ColdRoom, Delivery, Contact, Admin
+src/pages/                    Home, Parts, ProductPage, Vehicles, VehiclePage, Services, ColdRoom, Delivery, Contact, Admin
 src/admin/                    admin shell tabs, field components, context
 src/lib/                      content store, GitHub client, formatting, message builders
 src/styles/global.css         design system (storefront + admin)

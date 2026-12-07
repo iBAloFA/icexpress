@@ -16,7 +16,15 @@ import { mailtoHref, telHref, waHref } from '../lib/format'
 import { useHashScroll } from '../lib/hooks'
 import { useSite } from '../lib/store'
 
-const TOPICS = ['Parts quote', 'Workshop booking', 'Ice order', 'Machine rental', 'Trade & fleet', 'Something else']
+const TOPICS = [
+  'Parts quote',
+  'Vehicle purchase',
+  'Workshop booking',
+  'Ice order',
+  'Machine rental',
+  'Trade & fleet',
+  'Something else',
+]
 
 export default function Contact() {
   const { content } = useSite()

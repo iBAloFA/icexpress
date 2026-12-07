@@ -282,6 +282,16 @@ export const Instagram = (p: IconProps) => (
   </Svg>
 )
 
+export const Car = (p: IconProps) => (
+  <Svg {...p}>
+    <path d="M4 16v-3.2L6.2 7a2 2 0 0 1 1.9-1.4h7.8A2 2 0 0 1 17.8 7L20 12.8V16" />
+    <path d="M4 16h16" />
+    <path d="M5 12h14" />
+    <circle cx="7.5" cy="17.5" r="1.5" />
+    <circle cx="16.5" cy="17.5" r="1.5" />
+  </Svg>
+)
+
 export const Wrench = (p: IconProps) => (
   <Svg {...p}>
     <path d="M14.5 6.5a4 4 0 0 0 5.3 5.3L21 12l-9 9-3-3 9-9 .5-.5Z" />

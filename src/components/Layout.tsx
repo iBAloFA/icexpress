@@ -22,6 +22,7 @@ import { Stepper } from './ui'
 
 const NAV = [
   { to: '/parts', label: 'Parts' },
+  { to: '/vehicles', label: 'Vehicles' },
   { to: '/services', label: 'Services' },
   { to: '/cold-room', label: 'Ice & Cold Room' },
   { to: '/delivery', label: 'Delivery' },
@@ -35,6 +36,7 @@ const CURRENT_YEAR = new Date().getFullYear()
 const TITLES: Record<string, string> = {
   '/': 'ICE XPRESS — Parts, service and ice, delivered.',
   '/parts': 'Parts catalogue — ICE XPRESS',
+  '/vehicles': 'Shipped vehicles — ICE XPRESS',
   '/services': 'Vehicle services — ICE XPRESS',
   '/cold-room': 'Ice & Cold Room — ICE XPRESS',
   '/delivery': 'Delivery & fitting — ICE XPRESS',
@@ -60,7 +62,8 @@ export default function Layout() {
     window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior })
     const pageTitle = TITLES[pathname]
     if (pageTitle) document.title = pageTitle
-    else if (!pathname.startsWith('/parts/')) document.title = `${content.brand.name} — ${content.brand.tagline}`
+    else if (!pathname.startsWith('/parts/') && !pathname.startsWith('/vehicles/'))
+      document.title = `${content.brand.name} — ${content.brand.tagline}`
   }, [pathname, closeCart, content.brand.name, content.brand.tagline])
 
   useEffect(() => {
@@ -198,6 +201,7 @@ export default function Layout() {
           <div className="footer__col">
             <h4>Shop</h4>
             <Link to="/parts">Parts catalogue</Link>
+            <Link to="/vehicles">Shipped vehicles</Link>
             <Link to="/services">Vehicle services</Link>
             <Link to="/cold-room">Cold room &amp; ice</Link>
             <Link to="/cold-room#rentals">Machine rental</Link>
