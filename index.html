@@ -37,25 +37,35 @@
       }
     </script>
     <script>
-      // GitHub Pages caches index.html for up to 10 minutes; auto-reload tabs
-      // that are still running a bundle older than the deployed one.
+      // GitHub Pages caches index.html for up to 10 minutes, while each deploy
+      // replaces the hashed JS files. A cached page can therefore point at a
+      // script that no longer exists and render nothing. Recover by reopening
+      // the page with a cache-busting query, capped to avoid reload loops.
       (function () {
+        var COUNT = 'icexpress.recover.count';
+        function recover() {
+          var attempts = Number(sessionStorage.getItem(COUNT) || 0);
+          if (attempts >= 3) return;
+          sessionStorage.setItem(COUNT, String(attempts + 1));
+          location.replace(location.pathname + '?v=' + Date.now() + location.hash);
+        }
+        window.addEventListener(
+          'error',
+          function (event) {
+            var target = event.target;
+            if (target && target.tagName === 'SCRIPT' && /assets\/index-/.test(target.src || '')) recover();
+          },
+          true,
+        );
         window.addEventListener('load', function () {
-          var script = document.querySelector('script[type="module"][src*="assets/index-"]');
-          if (!script) return;
-          var last = Number(sessionStorage.getItem('icexpress.buildcheck') || 0);
-          if (Date.now() - last < 60000) return;
-          fetch(location.pathname + '?fresh=' + Date.now(), { cache: 'no-store' })
-            .then(function (response) {
-              return response.ok ? response.text() : '';
-            })
-            .then(function (html) {
-              var match = html.match(/assets\/index-[A-Za-z0-9_-]+\.js/);
-              if (!match || script.getAttribute('src').indexOf(match[0]) !== -1) return;
-              sessionStorage.setItem('icexpress.buildcheck', String(Date.now()));
-              location.replace(location.pathname + '?v=' + Date.now() + location.hash);
-            })
-            .catch(function () {});
+          setTimeout(function () {
+            var root = document.getElementById('root');
+            if (!root || root.children.length) {
+              sessionStorage.removeItem(COUNT);
+              return;
+            }
+            recover();
+          }, 2500);
         });
       })();
     </script>
