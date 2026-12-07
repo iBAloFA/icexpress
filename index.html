@@ -43,7 +43,7 @@
         window.addEventListener('load', function () {
           var script = document.querySelector('script[type="module"][src*="assets/index-"]');
           if (!script) return;
-          var last = Number(sessionStorage.getItem('tn.buildcheck') || 0);
+          var last = Number(sessionStorage.getItem('icexpress.buildcheck') || 0);
           if (Date.now() - last < 60000) return;
           fetch(location.pathname + '?fresh=' + Date.now(), { cache: 'no-store' })
             .then(function (response) {
@@ -52,7 +52,7 @@
             .then(function (html) {
               var match = html.match(/assets\/index-[A-Za-z0-9_-]+\.js/);
               if (!match || script.getAttribute('src').indexOf(match[0]) !== -1) return;
-              sessionStorage.setItem('tn.buildcheck', String(Date.now()));
+              sessionStorage.setItem('icexpress.buildcheck', String(Date.now()));
               location.replace(location.pathname + '?v=' + Date.now() + location.hash);
             })
             .catch(function () {});

@@ -33,11 +33,23 @@ import {
   Upload,
 } from '../components/Icons'
 
-const TOKEN_KEY = 'tn.admin.token'
-const REPO_KEY = 'tn.admin.repo'
+// Namespaced to this site: balofa.github.io is shared with other Pages
+// projects, and localStorage is origin-scoped, not path-scoped.
+const TOKEN_KEY = 'icexpress.admin.token'
+const REPO_KEY = 'icexpress.admin.repo'
 const CONTENT_PATH = 'public/data/content.json'
 
 const clone = (value: SiteContent): SiteContent => JSON.parse(JSON.stringify(value)) as SiteContent
+
+function normalizeContent(value: unknown): SiteContent {
+  const remote = (value && typeof value === 'object' ? value : {}) as Partial<SiteContent>
+  const content: SiteContent = { ...(seed as SiteContent), ...remote }
+  const arrays = ['products', 'services', 'rentals', 'markets', 'stats', 'features', 'categories'] as const
+  for (const key of arrays) {
+    if (!Array.isArray(content[key])) Object.assign(content, { [key]: (seed as SiteContent)[key] })
+  }
+  return content
+}
 
 function loadRepo(): RepoConfig {
   try {
@@ -126,7 +138,7 @@ export default function Admin() {
         }
         setPhase('loading')
         const remote = await getFile(nextToken, nextRepo, CONTENT_PATH)
-        const remoteContent = remote ? (JSON.parse(remote.content) as SiteContent) : (seed as SiteContent)
+        const remoteContent = remote ? normalizeContent(JSON.parse(remote.content)) : (seed as SiteContent)
         let content = remoteContent
         let restored = false
         const key = draftKey(nextRepo)
@@ -135,7 +147,7 @@ export default function Admin() {
           try {
             const saved = JSON.parse(savedRaw) as { baseSha?: string; content?: SiteContent }
             if (saved.content && saved.baseSha === remote?.sha) {
-              content = saved.content
+              content = normalizeContent(saved.content)
               restored = true
             } else {
               localStorage.removeItem(key)
@@ -237,7 +249,7 @@ export default function Admin() {
     try {
       const remote = await getFile(token, repo, CONTENT_PATH)
       if (!remote) throw new Error('There is no published content file yet.')
-      const content = JSON.parse(remote.content) as SiteContent
+      const content = normalizeContent(JSON.parse(remote.content))
       setPublished(clone(content))
       setDraftState(clone(content))
       setSha(remote.sha)

@@ -4,8 +4,10 @@ import seed from '../data/defaultContent.json'
 import type { CurrencyCode, Product, SiteContent } from './types'
 import { formatMoney } from './format'
 
-const CURRENCY_KEY = 'tn.currency'
-const CART_KEY = 'tn.cart'
+// Namespaced to this site: balofa.github.io is shared with other Pages
+// projects, and localStorage is origin-scoped, not path-scoped.
+const CURRENCY_KEY = 'icexpress.currency'
+const CART_KEY = 'icexpress.cart'
 
 export interface CartLine {
   id: string
