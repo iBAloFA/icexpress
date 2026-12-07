@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#151814" />
+    <meta
+      name="description"
+      content="ICE XPRESS stocks genuine auto parts, runs a six-bay vehicle workshop, and delivers clear ice or rents ice machines from a 24-hour Lekki cold room."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ibalofa.github.io/icexpress/" />
+    <meta property="og:title" content="ICE XPRESS — Parts. Service. Ice. Delivered." />
+    <meta
+      property="og:description"
+      content="Genuine auto parts, workshop vehicle services, and same-day ice or ice-machine rental from one Lekki hub."
+    />
+    <meta property="og:image" content="https://ibalofa.github.io/icexpress/images/hero-auto.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://ibalofa.github.io/icexpress/images/hero-auto.webp" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Manrope:wght@300..800&display=swap"
+      rel="stylesheet"
+    />
+    <title>ICE XPRESS — Parts. Service. Ice. Delivered.</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "AutoPartsStore",
+        "name": "ICE XPRESS",
+        "description": "Genuine auto parts, workshop vehicle services, and a 24-hour Lagos cold room for ice sales and ice-machine rental.",
+        "areaServed": ["Lagos Island", "Lagos Mainland", "Nigeria"],
+        "knowsAbout": ["auto parts", "vehicle servicing", "cold chain logistics", "ice supply"]
+      }
+    </script>
+    <script>
+      // GitHub Pages caches index.html for up to 10 minutes; auto-reload tabs
+      // that are still running a bundle older than the deployed one.
+      (function () {
+        window.addEventListener('load', function () {
+          var script = document.querySelector('script[type="module"][src*="assets/index-"]');
+          if (!script) return;
+          var last = Number(sessionStorage.getItem('tn.buildcheck') || 0);
+          if (Date.now() - last < 60000) return;
+          fetch(location.pathname + '?fresh=' + Date.now(), { cache: 'no-store' })
+            .then(function (response) {
+              return response.ok ? response.text() : '';
+            })
+            .then(function (html) {
+              var match = html.match(/assets\/index-[A-Za-z0-9_-]+\.js/);
+              if (!match || script.getAttribute('src').indexOf(match[0]) !== -1) return;
+              sessionStorage.setItem('tn.buildcheck', String(Date.now()));
+              location.replace(location.pathname + '?v=' + Date.now() + location.hash);
+            })
+            .catch(function () {});
+        });
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
