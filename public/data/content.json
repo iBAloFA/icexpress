@@ -4,7 +4,7 @@
     "name": "ICE XPRESS",
     "tagline": "Clear ice. Cold room. Delivered.",
     "legalName": "ICE XPRESS Cold Chain",
-    "description": "A 24-hour Lekki cold room for clear, block and crushed ice, plus commercial ice machines for rent, delivered and serviced."
+    "description": "A 24-hour cold room for clear, block and crushed ice, plus commercial ice machines for rent, delivered and serviced."
   },
   "announcement": "Cold room running 24/7 — same-day ice across the island; machine rentals installed this week.",
   "contact": {
@@ -25,7 +25,7 @@
     }
   },
   "hero": {
-    "eyebrow": "Lekki · Clear ice · Machine rental",
+    "eyebrow": "· Clear ice · Machine rental",
     "title": "Clear ice,",
     "accent": "dropped on schedule.",
     "body": "Clear cubes, block ice and crushed ice by the bag from our 24-hour Lekki cold room — delivered same-day across the island. Plus commercial ice machines for rent, delivered, installed and serviced.",
@@ -46,8 +46,8 @@
       "label": "Machines for rent"
     },
     {
-      "value": "Same day",
-      "label": "Across Lagos Island"
+      "value": "Same day | Next day",
+      "label": "Across Lagos Mainland | Across Lagos Island"
     }
   ],
   "features": [
@@ -300,7 +300,7 @@
   },
   "about": {
     "title": "Cold room, ice and machines — one express stop.",
-    "body": "ICE XPRESS runs a 24-hour cold room in Lekki. We bag clear, block and crushed ice for bars, kitchens, events and seafood counters — and rent commercial ice machines to businesses that would rather make their own. One team, one standard: weigh it, seal it, deliver it cold.",
+    "body": "ICE XPRESS runs a 24-hour cold room. We bag clear, block, and crushed ice for bars, kitchens, events, and seafood counters—and rent commercial ice machines to businesses that prefer to make their own. One team, one standard: weigh it, seal it, deliver it cold.",
     "points": [
       "Same-day ice on orders before the zone cut-off",
       "Every bag weighed and sealed in a food-grade liner",
